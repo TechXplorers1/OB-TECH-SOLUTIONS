@@ -31,7 +31,7 @@ const Leadership = () => {
             {/* Image placeholder overlay for mobile readability if needed */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10 md:hidden" />
             <img 
-              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80" 
+              src="/Baron Boateng.jpeg" 
               alt="Baron Boateng" 
               className="w-full h-full object-cover object-top"
             />
