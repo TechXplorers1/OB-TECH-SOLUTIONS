@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Shield } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import BrandLogo from './BrandLogo';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -32,17 +33,12 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2 group">
-            <div className="bg-gradient-accent p-2 rounded-lg shadow-sm">
-              <Shield className="w-6 h-6 text-white" />
-            </div>
-            <span className={`font-poppins font-bold text-xl tracking-tight transition-colors group-hover:text-blue-500 ${
-              !isScrolled && location.pathname === '/' ? 'text-white' : 'text-brand-text'
-            }`}>
-              OB TECH<span className={`${
-                !isScrolled && location.pathname === '/' ? 'text-slate-300' : 'text-brand-muted'
-              } font-normal ml-1`}>SOLUTIONS</span>
-            </span>
+          <Link to="/" className="flex items-center group py-1">
+            <BrandLogo 
+              className="h-9 sm:h-11 md:h-12" 
+              isScrolled={isScrolled} 
+              pathname={location.pathname} 
+            />
           </Link>
 
           {/* Desktop Navigation */}

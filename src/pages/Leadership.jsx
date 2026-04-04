@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Globe, Mail, Users } from 'lucide-react';
+import { Users } from 'lucide-react';
 
 const Leadership = () => {
   return (
@@ -60,14 +60,6 @@ const Leadership = () => {
               </p>
             </div>
             
-            <div className="flex gap-4 border-t border-slate-100 pt-8 mt-auto">
-              <a href="#" className="flexItems-center justify-center w-12 h-12 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-400 hover:text-blue-600 text-slate-500 transition-all shadow-sm flex items-center">
-                <Globe className="w-5 h-5 mx-auto" />
-              </a>
-              <a href="mailto:Baron@obtech-solutions.com" className="flexItems-center justify-center w-12 h-12 rounded-full bg-slate-50 border border-slate-200 hover:border-blue-400 hover:text-blue-600 text-slate-500 transition-all shadow-sm flex items-center">
-                <Mail className="w-5 h-5 mx-auto" />
-              </a>
-            </div>
           </div>
         </motion.div>
       </div>

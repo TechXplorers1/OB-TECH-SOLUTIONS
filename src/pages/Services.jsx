@@ -37,11 +37,6 @@ const ServiceSection = ({ title, problem, solution, outcome, details, image, ico
             ))}
           </div>
         </div>
-        
-        <div className="bg-emerald-50 p-6 md:p-8 rounded-2xl border-l-4 border-l-emerald-500 shadow-sm border border-emerald-100">
-          <h4 className="text-sm font-bold text-emerald-700 uppercase tracking-wider mb-3">Measurable Business Outcome</h4>
-          <p className="text-emerald-950 font-bold leading-relaxed text-lg">{outcome}</p>
-        </div>
       </div>
     </motion.div>
     
@@ -49,7 +44,7 @@ const ServiceSection = ({ title, problem, solution, outcome, details, image, ico
       initial={{ opacity: 0, scale: 0.95 }}
       whileInView={{ opacity: 1, scale: 1 }}
       viewport={{ once: true, margin: "-100px" }}
-      className="flex-1 w-full flex flex-col h-full"
+      className="flex-1 w-full flex flex-col h-full gap-6"
     >
       <div className="flex-1 rounded-3xl bg-white border border-slate-200 shadow-xl overflow-hidden group min-h-[300px] md:min-h-[400px] lg:min-h-[500px] relative">
         <img 
@@ -78,6 +73,11 @@ const ServiceSection = ({ title, problem, solution, outcome, details, image, ico
             ))}
           </ul>
         </div>
+      </div>
+
+      <div className="bg-emerald-50 p-6 md:p-8 rounded-2xl border-l-4 border-l-emerald-500 shadow-sm border border-emerald-100 shrink-0">
+        <h4 className="text-sm font-bold text-emerald-700 uppercase tracking-wider mb-3">Measurable Business Outcome</h4>
+        <p className="text-emerald-950 font-bold leading-relaxed text-lg">{outcome}</p>
       </div>
     </motion.div>
   </div>

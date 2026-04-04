@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Shield, Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
+import BrandLogo from './BrandLogo';
 
 const Footer = () => {
   return (
@@ -8,13 +9,12 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-12 mb-16">
           <div className="col-span-1 lg:col-span-2">
-            <Link to="/" className="flex items-center gap-2 mb-6 inline-flex">
-              <div className="bg-gradient-accent p-1.5 rounded-lg">
-                <Shield className="w-5 h-5 text-white" />
-              </div>
-              <span className="font-poppins font-bold text-xl tracking-tight text-brand-text">
-                OB TECH<span className="text-brand-muted font-normal ml-1">SOLUTIONS</span>
-              </span>
+            <Link to="/" className="inline-flex mb-6 group">
+              <BrandLogo 
+                className="h-12 md:h-16" 
+                isFooter={true} 
+                isScrolled={true} 
+              />
             </Link>
             <p className="text-brand-muted leading-relaxed max-w-md">
               We provide highly specialized Governance, Risk, and Compliance (GRC) advisory services. From embedding privacy into enterprise design systems to ensuring your technical controls exceed regulatory requirements securely, efficiently, and at scale.

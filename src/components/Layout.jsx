@@ -1,11 +1,13 @@
 import React, { useEffect } from 'react';
-import { Outlet, useLocation } from 'react-router-dom';
+import { useOutlet, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import Navbar from './Navbar';
 import Footer from './Footer';
+import FloatingWhatsApp from './FloatingWhatsApp';
 
 const Layout = () => {
   const location = useLocation();
+  const outlet = useOutlet();
 
   // Scroll to top on route change
   useEffect(() => {
@@ -24,11 +26,12 @@ const Layout = () => {
             exit={{ opacity: 0, y: -15 }}
             transition={{ duration: 0.3 }}
           >
-            <Outlet />
+            {outlet}
           </motion.div>
         </AnimatePresence>
       </main>
       <Footer />
+      <FloatingWhatsApp />
     </div>
   );
 };
