@@ -28,38 +28,78 @@ const Leadership = () => {
           <div className="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500 z-20" />
           
           <div className="w-full md:w-2/5 aspect-[4/5] md:aspect-auto relative bg-slate-100">
-            {/* Image placeholder overlay for mobile readability if needed */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10 md:hidden" />
             <img 
               src="/Baron Boateng.jpeg" 
               alt="Baron Boateng" 
               className="w-full h-full object-cover object-top"
             />
-            {/* Mobile name overlay */}
             <div className="absolute bottom-6 left-6 z-20 md:hidden">
               <h2 className="text-3xl font-bold text-white mb-1">Baron Boateng</h2>
-              <h3 className="text-blue-300 font-bold uppercase tracking-wider text-sm">Founder & Managing Partner</h3>
+              <h3 className="text-blue-300 font-bold uppercase tracking-wider text-sm">Founder</h3>
             </div>
           </div>
           
           <div className="w-full md:w-3/5 p-10 md:p-16 relative z-10 flex flex-col justify-center bg-white">
             <div className="hidden md:block mb-8">
               <h2 className="text-4xl font-black text-brand-text mb-2 tracking-tight">Baron Boateng</h2>
-              <h3 className="text-blue-600 font-bold tracking-widest uppercase text-sm">Founder & Managing Partner</h3>
+              <h3 className="text-blue-600 font-bold tracking-widest uppercase text-sm">Founder</h3>
             </div>
             
             <div className="space-y-6 text-brand-muted text-lg leading-relaxed mb-10">
               <p>
-                Baron brings over 15 years of highly specialized experience in enterprise cybersecurity architecture, complex regulatory compliance, and global data privacy operations. Prior to founding OB Tech Solutions, he spearheaded international compliance initiatives for Fortune 500 organizations, successfully navigating and implementing complex regulatory landscapes including the NIST Risk Management Framework, FedRAMP, and the European Union's GDPR.
+                Baron Boateng is the Founder of OB Tech Solutions and a trusted advisor in data privacy, AI governance, and cybersecurity. He specializes in architecting privacy-by-design frameworks and guiding organizations through complex regulatory and emerging technology landscapes with precision and efficiency.
               </p>
               <p>
-                His professional philosophy centers heavily on <strong>"Compliance as Code"</strong>—the deep-rooted belief that true enterprise security is not found in static documentation, but in hardened, engineering-led technical controls that scale securely alongside rapid business innovation. 
+                With deep expertise across cloud ecosystems, AI-driven platforms, and enterprise risk management, Baron partners with organizations to operationalize privacy, strengthen governance, and safeguard sensitive data at scale.
               </p>
               <p>
-                Under his leadership, OB Tech Solutions has achieved a 100% audit success rate for its clients, transforming bureaucratic compliance hurdles into streamlined, competitive business advantages.
+                As a proud U.S. Army veteran, he brings a disciplined, mission-driven approach to every engagement—delivering strategic clarity, resilience, and trust in an increasingly complex digital world.
               </p>
             </div>
-            
+          </div>
+        </motion.div>
+
+        {/* Naresh PN — Offshore Manager */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2 }}
+          className="max-w-5xl mx-auto mt-16 bg-white border border-slate-200 shadow-2xl rounded-[3rem] overflow-hidden flex flex-col md:flex-row-reverse relative"
+        >
+          {/* Accent bar */}
+          <div className="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-cyan-500 via-indigo-600 to-blue-600 z-20" />
+
+          <div className="w-full md:w-2/5 aspect-[4/5] md:aspect-auto relative bg-slate-100">
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10 md:hidden" />
+            <img
+              src="/Naresh PN.jpeg"
+              alt="Naresh PN"
+              className="w-full h-full object-cover object-top"
+            />
+            <div className="absolute bottom-6 left-6 z-20 md:hidden">
+              <h2 className="text-3xl font-bold text-white mb-1">Naresh PN</h2>
+              <h3 className="text-cyan-300 font-bold uppercase tracking-wider text-sm">Offshore Manager</h3>
+            </div>
+          </div>
+
+          <div className="w-full md:w-3/5 p-10 md:p-16 relative z-10 flex flex-col justify-center bg-white">
+            <div className="hidden md:block mb-8">
+              <h2 className="text-4xl font-black text-brand-text mb-2 tracking-tight">Naresh PN</h2>
+              <h3 className="text-cyan-600 font-bold tracking-widest uppercase text-sm">Offshore Manager</h3>
+            </div>
+
+            <div className="space-y-6 text-brand-muted text-lg leading-relaxed mb-10">
+              <p>
+                Naresh PN serves as the Offshore Manager at OB Tech Solutions, overseeing all offshore operations from end to end. He is the central force that ensures seamless coordination between global teams, maintaining the highest standards of quality, efficiency, and delivery across every offshore engagement.
+              </p>
+              <p>
+                With a strong foundation in project management and cross-functional team leadership, Naresh drives operational excellence by aligning offshore workflows with the company's strategic objectives. His hands-on approach bridges communication gaps, accelerates timelines, and keeps complex multi-region projects on track.
+              </p>
+              <p>
+                Naresh's ability to manage people, processes, and priorities in dynamic offshore environments makes him an indispensable pillar of OB Tech Solutions—ensuring that every offshore function runs with precision, accountability, and a relentless focus on results.
+              </p>
+            </div>
           </div>
         </motion.div>
       </div>

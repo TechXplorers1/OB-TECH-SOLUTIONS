@@ -92,13 +92,8 @@ const Contact = () => {
               <ContactInfo
                 icon={Phone}
                 title="Call our headquarters"
-                details="+1 (646) 623-5460"
-                link="tel:+16466235460"
-              />
-              <ContactInfo
-                icon={Mail}
-                title="Executive Inquiries"
-                details="advisory@obtech-solutions.com"
+                details="+1 (469) 264-6625"
+                link="tel:+14692646625"
               />
             </div>
             <div className="p-8 border border-slate-200 rounded-[2rem] bg-slate-50">

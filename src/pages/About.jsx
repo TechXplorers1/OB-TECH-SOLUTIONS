@@ -73,10 +73,6 @@ const About = () => {
                 </li>
                 <li className="flex items-start gap-3">
                   <ChevronRight className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
-                  <span><strong>100% Audit Pass Rate</strong> across all clients undergoing formal 3PAO assessments.</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <ChevronRight className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
                   <span><strong>Global Reach</strong>, mapping overlapping international laws into singular common control architectures.</span>
                 </li>
               </ul>

@@ -15,7 +15,7 @@ const WhatsAppIcon = ({ className }) => (
 const FloatingWhatsApp = () => {
   return (
     <motion.a
-      href="https://wa.me/16466235460"
+      href="https://wa.me/14692646625"
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center justify-center group"

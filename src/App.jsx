@@ -10,6 +10,8 @@ import CapabilityStatement from './pages/CapabilityStatement';
 import Approach from './pages/Approach';
 import Leadership from './pages/Leadership';
 import Contact from './pages/Contact';
+import PrivacyPolicy from './pages/PrivacyPolicy';
+import TermsOfService from './pages/TermsOfService';
 
 function App() {
   return (
@@ -23,6 +25,8 @@ function App() {
           <Route path="approach" element={<Approach />} />
           <Route path="leadership" element={<Leadership />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="terms" element={<TermsOfService />} />
         </Route>
       </Routes>
     </Router>

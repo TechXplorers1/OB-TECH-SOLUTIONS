@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa';
 import BrandLogo from './BrandLogo';
 
 const Footer = () => {
@@ -41,7 +42,11 @@ const Footer = () => {
               </li>
               <li className="flex items-start gap-3 text-brand-muted text-sm group">
                 <Phone className="w-5 h-5 text-blue-600 shrink-0" />
-                <a href="tel:+16466235460" className="hover:text-blue-600 font-medium transition-colors">+1 (646) 623-5460</a>
+                <a href="tel:+14692646625" className="hover:text-blue-600 font-medium transition-colors">+1 (469) 264-6625</a>
+              </li>
+              <li className="flex items-start gap-3 text-brand-muted text-sm group">
+                <FaWhatsapp className="w-5 h-5 text-green-500 shrink-0" />
+                <a href="https://wa.me/14692646625" target="_blank" rel="noopener noreferrer" className="hover:text-green-500 font-medium transition-colors">WhatsApp: +1 (469) 264-6625</a>
               </li>
               <li className="flex items-start gap-3 text-brand-muted text-sm group">
                 <MapPin className="w-5 h-5 text-blue-600 shrink-0" />
