@@ -27,8 +27,21 @@ const Navbar = () => {
   return (
     <nav
       className={`fixed w-full z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm py-4' : 'bg-transparent py-6'
+        isScrolled
+          ? 'bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm py-4'
+          : 'py-6'
       }`}
+      style={
+        !isScrolled
+          ? {
+              background:
+                'linear-gradient(to bottom, rgba(255,255,255,0.18) 0%, rgba(255,255,255,0.10) 60%, transparent 100%)',
+              backdropFilter: 'blur(6px)',
+              WebkitBackdropFilter: 'blur(6px)',
+              boxShadow: '0 2px 24px 0 rgba(255,255,255,0.06)',
+            }
+          : undefined
+      }
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">

@@ -5,7 +5,7 @@ import { ArrowRight, ChevronRight } from 'lucide-react';
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-[90vh] flex items-center pt-24 pb-12 overflow-hidden bg-slate-900">
+    <section className="relative min-h-[90vh] flex items-center pt-36 pb-12 overflow-hidden bg-slate-900">
       {/* Absolute Full-Width Background Image */}
       <div className="absolute inset-0 z-0">
         <img 
