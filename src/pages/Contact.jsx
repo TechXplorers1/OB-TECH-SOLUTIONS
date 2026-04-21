@@ -96,15 +96,6 @@ const Contact = () => {
                 link="tel:+14692646625"
               />
             </div>
-            <div className="p-8 border border-slate-200 rounded-[2rem] bg-slate-50">
-              <p className="text-sm font-bold text-slate-500 uppercase tracking-widest mb-4">Securing the world's most critical data</p>
-              <div className="flex flex-wrap gap-4 opacity-50">
-                {/* Simplified logos */}
-                <span className="font-bold text-brand-text text-xl">ACME Corp</span>
-                <span className="font-bold text-brand-text text-xl">GlobalTech</span>
-                <span className="font-bold text-brand-text text-xl">Nexus</span>
-              </div>
-            </div>
           </motion.div>
 
           <motion.div
@@ -156,6 +147,7 @@ const Contact = () => {
                     <option value="">Select an advisory area...</option>
                     <option value="SOC 2 / ISO 27001 Readiness">SOC 2 / ISO 27001 Readiness</option>
                     <option value="FedRAMP Architecture">FedRAMP Architecture</option>
+                    <option value="CMMC Readiness">CMMC Readiness</option>
                     <option value="Privacy Engineering (GDPR/CCPA)">Privacy Engineering (GDPR/CCPA)</option>
                     <option value="AI Governance">AI Governance</option>
                     <option value="Other Consultation">Other Consultation</option>

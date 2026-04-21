@@ -119,7 +119,7 @@ const Services = () => {
             "Consent management platform engineering"
           ]}
           outcome="Accelerated global product launches with definitively proven, built-in regulatory compliance, dramatically reduced legal liability, and enhanced consumer trust."
-          image="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80"
+          image="/Privacy Engineering.jpeg"
           icon={Lock}
           reversed={false}
         />
@@ -132,10 +132,11 @@ const Services = () => {
             "Pre-audit capability maturity modeling",
             "System Security Plan (SSP) generation",
             "NIST SP 800-53 implementation & tailoring",
-            "Zero-trust network architecture alignment"
+            "Zero-trust network architecture alignment",
+            "CMMC Readiness Assessments"
           ]}
           outcome="Achieve and maintain target maturity levels with zero friction, successfully passing intense 3PAO audits and unlocking extremely lucrative federal and enterprise B2B revenue channels."
-          image="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80"
+          image="/Cybersecurity Compliance.jpeg"
           icon={ShieldCheck}
           reversed={true}
         />
@@ -151,7 +152,7 @@ const Services = () => {
             "Generative AI Acceptable Use Policy drafting"
           ]}
           outcome="Safe, ethical, and fully governed AI operationalization that protects proprietary intellectual property while seamlessly anticipating and complying with sweeping global AI regulations."
-          image="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80"
+          image="/AI Governance & Risk.jpeg"
           icon={BrainCircuit}
           reversed={false}
         />
@@ -167,7 +168,7 @@ const Services = () => {
             "Continuous supply chain risk monitoring"
           ]}
           outcome="A highly fortified digital supply chain featuring measurable risk reduction, accelerated procurement cycles, and complete, real-time visibility into your extended third-party attack surface."
-          image="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80"
+          image="/Vendor Risk Management.jpeg"
           icon={FileSearch}
           reversed={true}
         />

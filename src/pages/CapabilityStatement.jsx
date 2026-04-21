@@ -80,7 +80,7 @@ const CapabilityStatement = () => {
         <div className="mb-24 bg-white p-6 sm:p-8 md:p-10 rounded-[2rem] md:rounded-[2.5rem] shadow-sm border border-slate-200">
           <p className="text-center text-sm font-bold text-slate-400 uppercase tracking-widest mb-8">Demonstrated Expertise Across Target Frameworks</p>
           <div className="flex flex-wrap justify-center gap-3 md:gap-5">
-            {['NIST RMF', 'NIST SP 800-53', 'NIST CSF 2.0', 'GDPR', 'FedRAMP (High/Moderate)', 'ISO 27001', 'ISO 27701 (Privacy)', 'CCPA/CPRA', 'SOC 2 Type II', 'HIPAA / HITECH', 'EU AI Act', 'CMMC 2.0'].map((tag) => (
+            {['NIST RMF', 'NIST SP 800-53', 'NIST CSF 2.0', 'GDPR', 'FedRAMP', 'ISO 27001', 'ISO 27701 (Privacy)', 'CCPA/CPRA', 'SOC 2 Type II', 'HIPAA / HITECH', 'EU AI Act', 'CMMC 2.0'].map((tag) => (
               <span key={tag} className="px-5 py-3 rounded-xl border border-slate-200 bg-slate-50 text-sm font-bold tracking-wide text-brand-text shadow-sm hover:border-blue-400 hover:text-blue-700 hover:bg-blue-50 transition-colors cursor-default">
                 {tag}
               </span>

@@ -22,6 +22,9 @@ const TrustBar = () => {
             <div className="flex items-center gap-2 grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300">
               <span className="font-poppins font-black text-2xl text-slate-800 tracking-tight">SOC 2</span>
             </div>
+            <div className="flex items-center gap-2 grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300">
+              <span className="font-poppins font-black text-2xl text-slate-800 tracking-tight">CMMC</span>
+            </div>
           </div>
         </div>
       </div>

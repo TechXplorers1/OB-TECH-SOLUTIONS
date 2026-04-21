@@ -8,28 +8,28 @@ const ServicesPreview = () => {
     {
       title: "Privacy Engineering",
       description: "We map exponentially growing data flows and bake robust privacy requirements natively into your software engineering lifecycles. Go beyond theoretical compliance.",
-      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80",
+      image: "/Privacy Engineering.jpeg",
       icon: Lock,
       link: "/services"
     },
     {
       title: "Cybersecurity Compliance",
       description: "Architecting zero-trust networks and guiding infrastructure through the rigorous demands of NIST RMF, FedRAMP, and ISO 27001 via engineering-led implementations.",
-      image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80",
+      image: "/Cybersecurity Compliance.jpeg",
       icon: ShieldCheck,
       link: "/services"
     },
     {
       title: "AI Governance & Risk",
       description: "Safely innovate with AI. We assess LLM vulnerabilities, deploy responsible usage frameworks, validate data provenance, and ensure compliance with the EU AI Act.",
-      image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80",
+      image: "/AI Governance & Risk.jpeg",
       icon: BrainCircuit,
       link: "/services"
     },
     {
       title: "Vendor Risk Management",
       description: "Automate third-party risk assessments, execute sub-processor contract alignment reviews, and establish continuous, scalable vendor lifecycle monitoring programs.",
-      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80",
+      image: "/Vendor Risk Management.jpeg",
       icon: FileSearch,
       link: "/services"
     }

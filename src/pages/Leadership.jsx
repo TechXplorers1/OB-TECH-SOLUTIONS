@@ -19,33 +19,33 @@ const Leadership = () => {
           </p>
         </div>
 
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           className="max-w-5xl mx-auto bg-white border border-slate-200 shadow-2xl rounded-[3rem] overflow-hidden flex flex-col md:flex-row relative"
         >
           {/* Subtle gradient accent bar */}
           <div className="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500 z-20" />
-          
+
           <div className="w-full md:w-2/5 aspect-[4/5] md:aspect-auto relative bg-slate-100">
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10 md:hidden" />
-            <img 
-              src="/Baron Boateng.jpeg" 
-              alt="Baron Boateng" 
+            <img
+              src="/Baron Boateng.jpeg"
+              alt="Baron Boateng"
               className="w-full h-full object-cover object-top"
             />
             <div className="absolute bottom-6 left-6 z-20 md:hidden">
               <h2 className="text-3xl font-bold text-white mb-1">Baron Boateng</h2>
-              <h3 className="text-blue-300 font-bold uppercase tracking-wider text-sm">Founder</h3>
+              <h3 className="text-blue-300 font-bold uppercase tracking-wider text-sm">Founder & Principal Consultant</h3>
             </div>
           </div>
-          
+
           <div className="w-full md:w-3/5 p-10 md:p-16 relative z-10 flex flex-col justify-center bg-white">
             <div className="hidden md:block mb-8">
               <h2 className="text-4xl font-black text-brand-text mb-2 tracking-tight">Baron Boateng</h2>
-              <h3 className="text-blue-600 font-bold tracking-widest uppercase text-sm">Founder</h3>
+              <h3 className="text-blue-600 font-bold tracking-widest uppercase text-sm">Founder & Principal Consultant</h3>
             </div>
-            
+
             <div className="space-y-6 text-brand-muted text-lg leading-relaxed mb-10">
               <p>
                 Baron Boateng is the Founder of OB Tech Solutions and a trusted advisor in data privacy, AI governance, and cybersecurity. He specializes in architecting privacy-by-design frameworks and guiding organizations through complex regulatory and emerging technology landscapes with precision and efficiency.
@@ -60,7 +60,7 @@ const Leadership = () => {
           </div>
         </motion.div>
 
-        {/* Naresh PN — Offshore Manager */}
+        {/* Naresh PN — Agile Coach */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -79,25 +79,25 @@ const Leadership = () => {
             />
             <div className="absolute bottom-6 left-6 z-20 md:hidden">
               <h2 className="text-3xl font-bold text-white mb-1">Naresh PN</h2>
-              <h3 className="text-cyan-300 font-bold uppercase tracking-wider text-sm">Offshore Manager</h3>
+              <h3 className="text-cyan-300 font-bold uppercase tracking-wider text-sm">Agile Coach</h3>
             </div>
           </div>
 
           <div className="w-full md:w-3/5 p-10 md:p-16 relative z-10 flex flex-col justify-center bg-white">
             <div className="hidden md:block mb-8">
               <h2 className="text-4xl font-black text-brand-text mb-2 tracking-tight">Naresh PN</h2>
-              <h3 className="text-cyan-600 font-bold tracking-widest uppercase text-sm">Offshore Manager</h3>
+              <h3 className="text-cyan-600 font-bold tracking-widest uppercase text-sm">Agile Coach</h3>
             </div>
 
             <div className="space-y-6 text-brand-muted text-lg leading-relaxed mb-10">
               <p>
-                Naresh PN serves as the Offshore Manager at OB Tech Solutions, overseeing all offshore operations from end to end. He is the central force that ensures seamless coordination between global teams, maintaining the highest standards of quality, efficiency, and delivery across every offshore engagement.
+                Naresh PN serves as an Agile Coach at OB Tech Solutions, specializing in driving agile transformations and fostering a culture of continuous improvement. As a SAFe Practice Consultant (SPC), he brings deep expertise in scaling agile frameworks across complex enterprise environments.
               </p>
               <p>
-                With a strong foundation in project management and cross-functional team leadership, Naresh drives operational excellence by aligning offshore workflows with the company's strategic objectives. His hands-on approach bridges communication gaps, accelerates timelines, and keeps complex multi-region projects on track.
+                With a strong foundation in lean-agile principles and cross-functional team leadership, Naresh partners with organizations to optimize value delivery, enhance team collaboration, and accelerate time-to-market. His hands-on coaching empowers high-performing teams to navigate change and achieve strategic alignment.
               </p>
               <p>
-                Naresh's ability to manage people, processes, and priorities in dynamic offshore environments makes him an indispensable pillar of OB Tech Solutions—ensuring that every offshore function runs with precision, accountability, and a relentless focus on results.
+                Naresh's ability to mentor leaders, streamline processes, and implement agile best practices makes him an indispensable pillar of OB Tech Solutions—ensuring that our delivery functions operate with agility, resilience, and a relentless focus on customer value.
               </p>
             </div>
           </div>

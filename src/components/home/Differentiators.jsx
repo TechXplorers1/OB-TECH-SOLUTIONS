@@ -6,7 +6,7 @@ const Differentiators = () => {
   const diffs = [
     { 
       title: "Privacy + Security Engineering", 
-      desc: "Unlike siloed consultancies, we construct unified governance models. We solve for GDPR, SOC 2, and NIST simultaneously, drastically reducing operational overhead and duplicate audit fatigue.", 
+      desc: "Unlike siloed consultancies, we construct unified governance models. We solve for GDPR, SOC 2, CMMC, and NIST simultaneously, drastically reducing operational overhead and duplicate audit fatigue.", 
       icon: Layers 
     },
     { 
@@ -44,21 +44,6 @@ const Differentiators = () => {
             <p className="text-brand-muted text-xl mb-10 leading-relaxed">
               In a crowded market of "check-the-box" auditors, we provide consulting that fundamentally works in the real world. Our deliverables are precise, engineered blueprints designed for immediate enterprise integration. We build resilient compliance engines that accelerate your business.
             </p>
-            <div className="relative rounded-[2rem] overflow-hidden border border-slate-200 shadow-xl h-64 w-full">
-              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80" alt="Consultants" className="w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-slate-900/40" />
-              <div className="absolute inset-0 flex items-center justify-center p-8">
-                <div className="bg-white/90 backdrop-blur-md p-6 rounded-2xl w-full max-w-sm flex items-center gap-6 border border-white">
-                  <div className="text-center shrink-0">
-                    <span className="block text-4xl font-black text-blue-600 mb-1">100%</span>
-                  </div>
-                  <div>
-                    <span className="text-sm font-bold text-slate-800 uppercase tracking-widest block mb-1">Audit Pass Rate</span>
-                    <span className="text-xs text-slate-500 font-medium">Across all major frameworks</span>
-                  </div>
-                </div>
-              </div>
-            </div>
           </motion.div>
           
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
